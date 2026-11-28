@@ -1,5 +1,7 @@
 # Счёт на всех
 
+**[Попробовать демо](https://mainstarkov.github.io/node-team-split/)**
+
 Делит общий счёт между участниками и показывает, как распределить оставшиеся копейки.
 
 [Открыть демо](https://mainstarkov.github.io/node-team-split/)
